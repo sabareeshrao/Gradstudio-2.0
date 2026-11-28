@@ -13,7 +13,9 @@
   "course_id": "course-ai-engineering",
   "section_id": "section-machine-learning",
   "entrypoint": "index.html",
-  "assets": [],
+  "assets": [
+    "experiments.js"
+  ],
   "capabilities": {
     "network_origins": []
   }
