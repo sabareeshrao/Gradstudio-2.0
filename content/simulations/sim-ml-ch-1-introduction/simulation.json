@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "simulation",
+  "id": "sim-ml-ch-1-introduction",
+  "title": "Introduction to Machine Learning — 20 Idea Cards",
+  "slug": "ml-ch-1-introduction",
+  "description": "SUB-1 / SEC-1 / CH-1, IC-1–IC-20. Newly authored first-principles visual lesson following the Machine Learning syllabus.",
+  "order": 0,
+  "status": "published",
+  "access": {
+    "display": "open"
+  },
+  "course_id": "course-ai-engineering",
+  "section_id": "section-machine-learning",
+  "entrypoint": "index.html",
+  "assets": [],
+  "capabilities": {
+    "network_origins": []
+  }
+}
