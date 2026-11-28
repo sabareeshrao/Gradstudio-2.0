@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "simulation",
+  "id": "sim-ml-ch-3-ai-vs-ml-vs-dl",
+  "title": "Artificial Intelligence vs ML vs Deep Learning — 5 Idea Cards",
+  "slug": "ml-ch-3-ai-vs-ml-vs-dl",
+  "description": "SUB-1 / SEC-1 / CH-3, IC-29–IC-33. First-principles lesson following the syllabus and Deep Learning chapter design.",
+  "order": 4,
+  "status": "published",
+  "access": {
+    "display": "open"
+  },
+  "course_id": "course-ai-engineering",
+  "section_id": "section-machine-learning",
+  "entrypoint": "index.html",
+  "assets": [
+    "experiments.js"
+  ],
+  "capabilities": {
+    "network_origins": []
+  }
+}
