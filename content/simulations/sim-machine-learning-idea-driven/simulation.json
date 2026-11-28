@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "simulation",
+  "id": "sim-machine-learning-idea-driven",
+  "title": "Machine Learning — Recreating the Invention (25 Idea Cards)",
+  "slug": "machine-learning-idea-driven",
+  "order": 125,
+  "status": "published",
+  "access": {
+    "display": "open"
+  },
+  "course_id": "course-ai-engineering",
+  "section_id": "section-machine-learning",
+  "entrypoint": "index.html",
+  "assets": [
+    "experiment.js"
+  ],
+  "capabilities": {
+    "network_origins": []
+  }
+}
